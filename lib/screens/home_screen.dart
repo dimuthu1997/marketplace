@@ -9,7 +9,7 @@ import 'product_list_screen.dart';
 import 'product_details_screen.dart';
 
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({Key? key}) : super(key: key);
+  const HomeScreen({super.key});
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -54,7 +54,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       ),
                       image: const DecorationImage(
                         image: AssetImage('assets/images/banner.jpg'),
-                        fit: BoxFit.cover,
+                        fit: BoxFit.fill,
                       ),
                     ),
                     child: Container(
@@ -103,7 +103,7 @@ class _HomeScreenState extends State<HomeScreen> {
                             },
                             style: ElevatedButton.styleFrom(
                               backgroundColor: AppColors.primary,
-                              foregroundColor: Colors.white,
+                              foregroundColor: Colors.black,
                             ),
                             child: const Text('Shop Now'),
                           ),
@@ -131,7 +131,10 @@ class _HomeScreenState extends State<HomeScreen> {
                           onPressed: () {
                             // Navigate to all categories
                           },
-                          child: const Text('See all'),
+                          child: const Text(
+                            'See all',
+                            style: TextStyle(color: Colors.black),
+                          ),
                         ),
                       ],
                     ),
@@ -188,7 +191,10 @@ class _HomeScreenState extends State<HomeScreen> {
                               ),
                             );
                           },
-                          child: const Text('See all'),
+                          child: const Text(
+                            'See all',
+                            style: TextStyle(color: Colors.black),
+                          ),
                         ),
                       ],
                     ),

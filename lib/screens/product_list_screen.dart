@@ -10,8 +10,7 @@ class ProductListScreen extends StatelessWidget {
   final String? categoryId;
   final String title;
 
-  const ProductListScreen({Key? key, this.categoryId, required this.title})
-    : super(key: key);
+  const ProductListScreen({super.key, this.categoryId, required this.title});
 
   @override
   Widget build(BuildContext context) {

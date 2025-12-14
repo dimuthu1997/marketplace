@@ -6,8 +6,7 @@ class CategoryCard extends StatelessWidget {
   final Category category;
   final VoidCallback onTap;
 
-  const CategoryCard({Key? key, required this.category, required this.onTap})
-    : super(key: key);
+  const CategoryCard({super.key, required this.category, required this.onTap});
 
   @override
   Widget build(BuildContext context) {

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class ThemeProvider with ChangeNotifier {
   ThemeMode _themeMode = ThemeMode.light;
@@ -12,5 +13,21 @@ class ThemeProvider with ChangeNotifier {
         ? ThemeMode.dark
         : ThemeMode.light;
     notifyListeners();
+  }
+
+  /// Light Theme
+  ThemeData get lightTheme {
+    final baseTheme = ThemeData.light();
+    return baseTheme.copyWith(
+      textTheme: GoogleFonts.interTextTheme(baseTheme.textTheme),
+    );
+  }
+
+  /// Dark Theme
+  ThemeData get darkTheme {
+    final baseTheme = ThemeData.dark();
+    return baseTheme.copyWith(
+      textTheme: GoogleFonts.interTextTheme(baseTheme.textTheme),
+    );
   }
 }

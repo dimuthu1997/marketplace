@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class AppColors {
-  static const primary = Color(0xFF4A6572);
+  static const primary = Color(0xFFFFD82A);
   static const accent = Color(0xFFEA9A56);
   static const background = Color(0xFFF5F7FA);
   static const surface = Color(0xFFFFFFFF);
